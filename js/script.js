@@ -108,100 +108,100 @@ const obj1 = {a: 1, b: 2};
 const obj2 = {c: 3};
 const newObj = {...obj1, ...obj2}; */
 
-let number = Number(prompt("Bir ədəd daxil edin:"));
+// let number = Number(prompt("Bir ədəd daxil edin:"));
 
-if (number > 0) {
-  console.log("Müsbət");
-} else if (number < 0) {
-  console.log("Mənfi");
-} else {
-  console.log("Sıfır");
-}
+// if (number > 0) {
+//   console.log("Müsbət");
+// } else if (number < 0) {
+//   console.log("Mənfi");
+// } else {
+//   console.log("Sıfır");
+// }
 
-//-------------------------------------------------------------------------------------
+// //-------------------------------------------------------------------------------------
 
-let color = prompt("Rəng adını daxil edin:");
+// let color = prompt("Rəng adını daxil edin:");
 
-switch (color) {
-  case "qırmızı":
-  case "yaşıl":
-  case "mavi":
-  case "qara":
-  case "sarı":
-    console.log("Əla seçimdir!");
-    break;
-  default:
-    console.log("Naməlum rəng");
-}
+// switch (color) {
+//   case "qırmızı":
+//   case "yaşıl":
+//   case "mavi":
+//   case "qara":
+//   case "sarı":
+//     console.log("Əla seçimdir!");
+//     break;
+//   default:
+//     console.log("Naməlum rəng");
+// }
 
-//--------------------------------------------------------------------------------------
+// //--------------------------------------------------------------------------------------
 
-let brand = prompt("Avtomobil markasını daxil edin:");
+// let brand = prompt("Avtomobil markasını daxil edin:");
 
-switch (marka) {
-  case "bmw":
-  case "audi":
-  case "mercedes":
-    console.log("Almaniya");
-    break;
-  case "toyota":
-  case "honda":
-  case "nissan":
-    console.log("Yaponiya");
-    break;
-  case "ford":
-  case "chevrolet":
-    console.log("Amerika");
-    break;
-  case "peugeot":
-  case "renault":
-  case "Bugatti":
-    console.log("Fransa");
-    break;
-  default:
-    console.log("Naməlum marka");
-}
+// switch (marka) {
+//   case "bmw":
+//   case "audi":
+//   case "mercedes":
+//     console.log("Almaniya");
+//     break;
+//   case "toyota":
+//   case "honda":
+//   case "nissan":
+//     console.log("Yaponiya");
+//     break;
+//   case "ford":
+//   case "chevrolet":
+//     console.log("Amerika");
+//     break;
+//   case "peugeot":
+//   case "renault":
+//   case "Bugatti":
+//     console.log("Fransa");
+//     break;
+//   default:
+//     console.log("Naməlum marka");
+// }
 
-//------------------------------------------------------------------------------------
+// //------------------------------------------------------------------------------------
 
-for (let i = 1; i <= 100; i++) {
-  if (i % 2 === 0) {
-    console.log(i);
-  }
-}
+// for (let i = 1; i <= 100; i++) {
+//   if (i % 2 === 0) {
+//     console.log(i);
+//   }
+// }
 
-//------------------------------------------------------------------------------------
+// //------------------------------------------------------------------------------------
 
-let i = 1;
+// let i = 1;
 
-while (i <= 10) {
-  console.log(i * i);
-  i++;
-}
+// while (i <= 10) {
+//   console.log(i * i);
+//   i++;
+// }
 
-//------------------------------------------------------------------------------------
+// //------------------------------------------------------------------------------------
 
-function tersiniAl(metin) {
-  let tersMetin = "";
-  for (let i = metin.length - 1; i >= 0; i--) {
-    tersMetin += metin[i];
-  }
-  return tersMetin;
-}
+// function tersiniAl(metin) {
+//   let tersMetin = "";
+//   for (let i = metin.length - 1; i >= 0; i--) {
+//     tersMetin += metin[i];
+//   }
+//   return tersMetin;
+// }
 
-let netice = tersiniAl("Salam");
-console.log(netice);
+// let netice = tersiniAl("Salam");
+// console.log(netice);
 
-//----------------------------------------------------------------------------------
+// //----------------------------------------------------------------------------------
 
-function goster(insan) {
-  console.log("ad: " + insan.ad);
-  console.log("yas: " + insan.yas);
-  console.log("seher: " + insan.seher);
-}
+// function goster(insan) {
+//   console.log("ad: " + insan.ad);
+//   console.log("yas: " + insan.yas);
+//   console.log("seher: " + insan.seher);
+// }
 
-let insan = { ad: "Ali", yas: 25, seher: "Bakı" };
-goster(insan);
+// let insan = { ad: "Ali", yas: 25, seher: "Bakı" };
+// goster(insan);
 
 //-----------------------------------------------------------------------------------
 
